@@ -1,0 +1,16 @@
+{
+  "name": "@marshal/services",
+  "private": true,
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@marshal/api": "workspace:*",
+    "valtio": "^2.3.1",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@marshal/typescript-config": "workspace:*",
+    "@marshal/schemas": "workspace:*"
+  }
+}
